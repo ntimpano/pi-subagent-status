@@ -1,0 +1,9 @@
+{
+  "name": "pi-subagent-status",
+  "version": "0.1.0",
+  "description": "Shows which sub-agent is running in the footer",
+  "private": true,
+  "pi": {
+    "extensions": ["./src/index.ts"]
+  }
+}
